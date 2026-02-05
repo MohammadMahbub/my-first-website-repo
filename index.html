@@ -4,15 +4,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-    <link rel="stylesheet" href="/styles/blog.css">
+    <title>Check The Audio & Video Controls</title>
+    <link rel="stylesheet" href="styles/nav.css">
 </head>
 
 <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="index.html">Index</a>
+                    <ul class="dropdown">
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="form.html">Form</a></li>
+                        <li><a href="index.html">Index</a></li>
+                        <li><a href="table.html">Table</a></li>
+                    </ul>
+                </li>
+                <li><a href="table.html">Table</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <h1 class="hello">Hello World, hey i'm here.</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem commodi nulla vitae similique, minima cupiditate
         fugit aut accusantium perferendis, perspiciatis labore omnis at sequi quidem illo iure culpa ut quae.</p>
+    <br><br><br>
+    <h2>Check The Audio & Video System.</h2>
+    <audio controls src="assets/audio.mp3"></audio>
+    <video controls width="300px" src="assets/video.mp4"></video>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/MIpa0nlc2FQ?si=mRz0QeYQwCcAuryb"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 </body>
 

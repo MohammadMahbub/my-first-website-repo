@@ -1,4 +1,27 @@
-.hello {
-    background-color: brown;
+.main-header {
+    background-color: yellowgreen;
+    padding: 2px;
+    font-size: large;
+    color: black;
+    font-family: arial black;
+}
 
+nav>ul>li {
+    display: inline-block;
+    margin-right: 15px;
+    text-align: left;
+}
+
+nav li>a {
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.fabrics-store {
+    background-color: cadetblue;
+    padding: 1px
 }

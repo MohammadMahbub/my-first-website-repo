@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Table</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 2px solid black;
+            padding: 5px 10px;
+        }
+
+        thead {
+            border-collapse: collapse;
+        }
+
+        th {
+            border: 2px solid black;
+            padding: 5px 10px;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="index.html">Index</a>
+                    <ul class="dropdown">
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="form.html">Form</a></li>
+                        <li><a href="index.html">Index</a></li>
+                        <li><a href="table.html">Table</a></li>
+                    </ul>
+                </li>
+                <li><a href="table.html">Table</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>HTML TABLE</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Name</th>
+                    <th>Unit</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Bill Gates</td>
+                    <td>Form Microsoft</td>
+                    <td>$1000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Baki Ullah</td>
+                    <td>Imaan Knit</td>
+                    <td>$2000</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Kawser</td>
+                    <td>Ikl-Knitting</td>
+                    <td>$1100</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Mahbub</td>
+                    <td>Ikl-1</td>
+                    <td>$1500</td>
+                </tr>
+            </tbody>
+            <tfoot></tfoot>
+        </table><br><br>
+
+        <button title="Please click here" type="button">Click Me</button>
+        <button type="button" disabled>CLick Me</button>
+        <input type="number" min="8" max="50""number" id="">
+    </main>
+
+</body>
+
+</html>
